@@ -1,4 +1,4 @@
-# NeuroCommitSSM (IROS 2026) — Project Wiki
+# NeuroCommitSSM
 
 **NeuroCommitSSM** is a decision-centric shared autonomy framework for assistive robotic manipulation that predicts **commit readiness** (i.e., *when to execute*) from synchronized **EEG–EMG–Eye Tracking (ET)** signals and gates robot motion using **dwell/hysteresis** and a feasibility-checked **HOLD–ASSIST–COMMIT (HAC)** supervisor.
 
